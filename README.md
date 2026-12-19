@@ -10,10 +10,10 @@ This repository houses the complete teaching materials developed collaboratively
 
 The TA team consisted of three teaching assistants, each leading a core pedagogical pillar of the course:
 
-* **Farzad Shirvani** — *Problem Set Design & Solutions Author*
-  * Responsible for curating, translating, and designing weekly assignment problem sets.
-  * Adapted foundational problems from Pindyck & Rubinfeld while synthesizing advanced questions from supplementary microeconomic sources to match lecture pace and difficulty.
-  * Authored comprehensive, step-by-step Persian solution manuals with explicit economic and mathematical derivations.
+* **Farzad Shirvani** — *Problem Set Design, Solutions Author & Problem-Solving TA*
+  * Curated, translated, and designed 6 structured problem sets (including advanced bonus questions) adapted from Pindyck & Rubinfeld (9th ed.) and supplemented with Varian and Nicholson & Snyder.
+  * Authored comprehensive, step-by-step Persian solution manuals with explicit economic and mathematical derivations, utilizing Python to generate precise analytical diagrams.
+  * Led biweekly problem-set walkthrough and Q&A sessions following assignment deadlines (alternating with concept-review recitations) to present formal solutions and resolve students' analytical difficulties.
   * [LinkedIn Profile](https://www.linkedin.com/in/farzad-shirvani/) | [GitHub](https://github.com/Farzad-Shirvani)
 
 * **Mahya AliAkbari** — *Head TA & Recitation Sessions Lead*
